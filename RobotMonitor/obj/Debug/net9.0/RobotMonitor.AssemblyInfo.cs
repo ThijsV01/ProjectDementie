@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RobotMonitor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c9663d5d594d548302ef2941188aa078a436f0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("RobotMonitor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RobotMonitor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
